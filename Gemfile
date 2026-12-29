@@ -7,6 +7,6 @@ group :development do
   gem 'pry'
   gem 'rake'
   gem 'rubocop'
-  gem 'sqlite3', '~> 2.10.2'
+  gem 'sqlite3', '~> 2.11.0'
   gem 'test-unit'
 end
